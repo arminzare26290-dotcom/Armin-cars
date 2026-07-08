@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Armin Website</title>
+    <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+<nav>
+        <div class="logo">
+        ARMIN CARS
+    </div>
+
+    <button id="menuBtn">☰</button>
+    <a href="#">Home</a>
+    <a href="#">Cars</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <button id="themeBtn">🌙</button>
+    </nav>
+    <section class="hero">
+
+    <div class="hero-text">
+
+        
+ <h1 id="heroTitle">Bugatti Chiron</h1>
+
+        <p id="heroText">Luxury • Performance • Speed</p>
+
+        <button id="exploreBtn">Explore Cars</button>
+
+    </div>
+
+    <img src="bugatti.jpg" id="heroImage" alt="Car">
+<div class="hero-buttons">
+     <button id="prevHero">❮</button>
+    <button id="nextHero">❯</button>
+</div>
+<div class="hero-dots">
+
+    <span class="dot active" data-index="0"></span>
+    <span class="dot" data-index="1"></span>
+    <span class="dot" data-index="2"></span>
+
+</div>
+</section>
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search for a car...">
+</div>
+<h1  id="cars"  class="car-title">Featured Cars</h1>
+<div class="cars"  id="carsContainer">
+   <div class="box hidden" id="bmw-card">
+     <span class="badge">NEW</span>
+            <img src="bmw.jpg" width="100%">
+            <h2>bmw m4 competition</h2>
+            <p><i class="fa-solid fa-dollar-sign"></i>  price:<span class="price"> $89,000</span></p>
+                <p><i class="fa-solid fa-bolt"></i>  power: 503 HP</p>
+                 <p><i class="fa-solid fa-gauge-high"></i> 0-100: 3.8 s</p>
+                  <p><i class="fa-solid fa-flag-checkered"></i> Top Speed: 290 km/h</p>
+                   <a href="bmw.html">
+    <button>View Details</button>
+                   </a>
+            </div>
+            <div class="box hidden" id="mercedes-card">
+                <img src="c63.jpg" width="100%">
+                <h2>Mercedes C63 AMG</h2>
+                <p><i class="fa-solid fa-dollar-sign"></i>  Price:<span class="price"> $95,000</span></p>
+                <p><i class="fa-solid fa-bolt"></i>  power: 469 HP</p>
+                <p><i class="fa-solid fa-gauge-high"></i> 0-100: 4.0 s</p>
+                 <p><i class="fa-solid fa-flag-checkered"></i> Top Speed: 250 km/h</p>
+                  <a href="mercedes.html">
+    <button>View Details</button>
+</a>
+            </div>
+            <div class="box hidden"  id="bugatti-card">
+<span class="badge">HOT</span>
+    <img src="bugatti.jpg" alt="Bugatti Chiron">
+
+    <h2>Bugatti Chiron</h2>
+
+    <p><i class="fa-solid fa-dollar-sign"></i> Price: <span class="price">$3,300,000</span></p>
+
+    <p><i class="fa-solid fa-bolt"></i> Power: 1,479 HP</p>
+
+    <p><i class="fa-solid fa-gauge-high"></i> 0-100: 2.4 s</p>
+
+    <p><i class="fa-solid fa-flag-checkered"></i> Top Speed: 420 km/h</p>
+
+    <a href="bugatti.html">
+    <button>View Details</button>
+</a>
+
+</div>
+                  </div>
+            </div>
+            <section class="brands">
+
+    <h2>Featured Brands</h2>
+<section class="compare">
+
+    <h2>Compare Cars</h2>
+
+    <table class="compare-table">
+
+        <tr>
+            <th>Car</th>
+            <th>Power</th>
+            <th>Top Speed</th>
+            <th>Price</th>
+        </tr>
+
+        <tr>
+            <td>BMW M4</td>
+            <td>503 HP</td>
+            <td>290 km/h</td>
+            <td>$89,000</td>
+        </tr>
+
+        <tr>
+            <td>Mercedes C63</td>
+            <td>469 HP</td>
+            <td>250 km/h</td>
+            <td>$95,000</td>
+        </tr>
+
+        <tr>
+            <td>Bugatti Chiron</td>
+            <td>1479 HP</td>
+            <td>420 km/h</td>
+            <td>$3,300,000</td>
+        </tr>
+
+    </table>
+
+</section>
+    <div class="brand-container">
+
+        <a href="bmw.html" class="brand-card">
+            <h3>BMW</h3>
+        </a>
+
+        <a href="mercedes.html" class="brand-card">
+            <h3>Mercedes-Benz</h3>
+        </a>
+
+        <a href="bugatti.html"  class="brand-card">
+            <h3>Bugatti</h3>
+        </a>
+
+    </div>
+
+</section>
+<script src="script.js"></script>
+<button id="topBtn">⬆</button>
+<footer>
+
+    <h2>ARMIN CARS</h2>
+
+    <p>Luxury • Performance • Speed</p>
+
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 ARMIN CARS. All rights reserved.
+    </p>
+
+</footer>
+</body>
+<div id="loader">
+
+    <div class="loader-logo">
+    ARMIN <span>CARS</span>
+</div>
+
+    <div class="loader-bar">
+
+        <div class="loader-fill"></div>
+
+    </div>
+
+</div>
+</html>

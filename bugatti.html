@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bugatti Chiron</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">🏠 Home</a>
+</nav>
+
+<div class="car-page">
+
+    <img src="bugatti.jpg" id="mainImage" alt="Bugatti Chiron"  onclick="openLightbox()">
+
+    <hr>
+
+    <h2>About Bugatti Chiron</h2>
+
+    <p>
+        The Bugatti Chiron is one of the fastest and most luxurious hypercars
+        in the world. It is powered by an 8.0-liter quad-turbocharged W16 engine
+        producing 1,479 horsepower, delivering incredible acceleration and a
+        breathtaking top speed.
+    </p>
+
+    <h2>Technical Specifications</h2>
+
+    <table class="specs">
+
+        <tr>
+            <td>Engine</td>
+            <td>8.0L Quad Turbo W16</td>
+        </tr>
+
+        <tr>
+            <td>Power</td>
+            <td>1479 HP</td>
+        </tr>
+
+        <tr>
+            <td>Top Speed</td>
+            <td>420 km/h</td>
+        </tr>
+
+        <tr>
+            <td>0-100 km/h</td>
+            <td>2.4 sec</td>
+        </tr>
+
+        <tr>
+            <td>Price</td>
+            <td>$3,300,000</td>
+        </tr>
+
+    </table>
+
+    <h2>Gallery</h2>
+
+    <div class="gallery">
+
+        <img src="bugatti-front.jpg" class="thumb"  onclick="changeImage(this.src)">
+
+        <img src="bugatti-interior.jpg" class="thumb"  onclick="changeImage(this.src)">
+
+        <img src="bugatti-rear.jpg" class="thumb"  onclick="changeImage(this.src)">
+
+    </div>
+
+    <div class="car-info">
+
+        <h1>Bugatti Chiron</h1>
+
+        <p><strong>💰 Price:</strong> $3,300,000</p>
+
+        <p><strong>⚡ Power:</strong> 1479 HP</p>
+
+        <p><strong>🚀 0-100:</strong> 2.4 Seconds</p>
+
+        <p><strong>🏁 Top Speed:</strong> 420 km/h</p>
+
+        <p><strong>🔧 Engine:</strong> 8.0L Quad-Turbo W16</p>
+
+        <button id="buyBtn">Buy Now</button>
+
+    </div>
+
+</div>
+<div id="lightbox" class="lightbox">
+
+    <span class="close" onclick="closeLightbox()">&times;</span>
+
+    <img id="lightboxImage">
+
+</div>
+<script src="script.js"></script>
+<footer>
+
+    <h2>ARMIN CARS</h2>
+
+    <p>Luxury • Performance • Speed</p>
+
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 ARMIN CARS. All rights reserved.
+    </p>
+
+</footer>
+</body>
+</html>

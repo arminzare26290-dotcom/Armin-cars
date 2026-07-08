@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW M4 Competition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+    <a href="index.html">🏠 Home</a>
+</nav>
+
+<div class="car-page">
+
+    <img src="bmw.jpg" id="mainImage" alt="BMW M4" onclick="openLightbox()">
+    <hr>
+
+<h2>About BMW M4 Competition</h2>
+
+<p>
+The BMW M4 Competition is a high-performance sports coupe powered by a
+3.0-liter twin-turbo inline-6 engine producing 503 horsepower.
+It combines luxury, technology and incredible driving dynamics.
+</p>
+<h2>Technical Specifications</h2>
+<table class="specs">
+
+<tr>
+<td>Engine</td>
+<td>3.0L Twin Turbo</td>
+</tr>
+
+<tr>
+<td>Power</td>
+<td>503 HP</td>
+</tr>
+
+<tr>
+<td>Top Speed</td>
+<td>290 km/h</td>
+</tr>
+
+<tr>
+<td>0-100 km/h</td>
+<td>3.8 sec</td>
+</tr>
+
+<tr>
+<td>Price</td>
+<td>$89,000</td>
+</tr>
+
+</table>
+<h2>Gallery</h2>
+
+<div class="gallery">
+
+    <img src="bmw-front.jpg" class="thumb" onclick="changeImage(this.src)">
+
+    <img src="bmw-interior.jpg" class="thumb" onclick="changeImage(this.src)">
+
+    <img src="bmw-rear.jpg" class="thumb" onclick="changeImage(this.src)">
+
+</div>
+
+    <div class="car-info">
+        <h1>BMW M4 Competition</h1>
+
+        <p><strong>💰 Price:</strong> $89,000</p>
+        <p><strong>⚡ Power:</strong> 503 HP</p>
+        <p><strong>🚀 0-100:</strong> 3.8 Seconds</p>
+        <p><strong>🏁 Top Speed:</strong> 290 km/h</p>
+        <p><strong>🔧 Engine:</strong> 3.0L Twin-Turbo Inline-6</p>
+
+        <button id="buyBtn">Buy Now</button>
+
+    </div>
+
+</div>
+<div id="lightbox" class="lightbox">
+
+    <span class="close" onclick="closeLightbox()">&times;</span>
+
+    <img id="lightboxImage">
+
+</div>
+<script src="script.js"></script>
+<footer>
+
+    <h2>ARMIN CARS</h2>
+
+    <p>Luxury • Performance • Speed</p>
+
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 ARMIN CARS. All rights reserved.
+    </p>
+
+</footer>
+</body>
+</html>

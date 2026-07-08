@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes C63 AMG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">🏠 Home</a>
+</nav>
+
+<div class="car-page">
+
+    <img src="c63.jpg" id="mainImage" alt="Mercedes C63 AMG" onclick="openLightbox()">
+
+    <hr>
+
+    <h2>About Mercedes C63 AMG</h2>
+
+    <p>
+        The Mercedes-AMG C63 is a high-performance luxury sports sedan powered
+        by a 4.0-liter twin-turbo V8 engine. It combines aggressive styling,
+        premium comfort and thrilling performance for both everyday driving
+        and the race track.
+    </p>
+
+    <h2>Technical Specifications</h2>
+
+    <table class="specs">
+
+        <tr>
+            <td>Engine</td>
+            <td>4.0L Twin-Turbo V8</td>
+        </tr>
+
+        <tr>
+            <td>Power</td>
+            <td>469 HP</td>
+        </tr>
+
+        <tr>
+            <td>Top Speed</td>
+            <td>250 km/h</td>
+        </tr>
+
+        <tr>
+            <td>0-100 km/h</td>
+            <td>4.0 sec</td>
+        </tr>
+
+        <tr>
+            <td>Price</td>
+            <td>$95,000</td>
+        </tr>
+
+    </table>
+
+    <h2>Gallery</h2>
+
+    <div class="gallery">
+
+         <img src="c63-front.jpg" class="thumb" onclick="changeImage(this.src)">
+
+    <img src="c63-interior.jpg" class="thumb" onclick="changeImage(this.src)">
+
+    <img src="c63-rear.jpg" class="thumb" onclick="changeImage(this.src)">
+
+    </div>
+
+    <div class="car-info">
+
+        <h1>Mercedes C63 AMG</h1>
+
+        <p><strong>💰 Price:</strong> $95,000</p>
+
+        <p><strong>⚡ Power:</strong> 469 HP</p>
+
+        <p><strong>🚀 0-100:</strong> 4.0 Seconds</p>
+
+        <p><strong>🏁 Top Speed:</strong> 250 km/h</p>
+
+        <p><strong>🔧 Engine:</strong> 4.0L Twin-Turbo V8</p>
+
+        <button id="buyBtn">Buy Now</button>
+
+    </div>
+
+</div>
+
+<div id="lightbox" class="lightbox">
+
+    <span class="close" onclick="closeLightbox()">&times;</span>
+
+    <img id="lightboxImage">
+
+</div>
+<script src="script.js"></script>
+<footer>
+
+    <h2>ARMIN CARS</h2>
+
+    <p>Luxury • Performance • Speed</p>
+
+    <div class="footer-links">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 ARMIN CARS. All rights reserved.
+    </p>
+
+</footer>
+</body>
+</html>
